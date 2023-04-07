@@ -35,7 +35,7 @@ call LspAddServer([#{filetype: 'go',
 Sample code to add the deno language server to the LSP plugin
 ```
 call LspAddServer([#{filetype: ['javascript', 'typescript'],
-                 \   path: 'deno',
+                 \   path: '/usr/local/bin/deno',
                  \   args: ['lsp'],
                  \   debug: v:true,
                  \   initializationOptions: {
@@ -44,5 +44,3 @@ call LspAddServer([#{filetype: ['javascript', 'typescript'],
                  \   }
                  \ }])
 ```
-
-
