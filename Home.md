@@ -77,7 +77,7 @@ call LspAddServer([#{name: 'jdtls',
                  \ }])
 ```
 
-## LusLS
+## Lua Language Server
 **Language**: Lua
 
 **Home Page**: [https://github.com/LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server)
@@ -158,6 +158,20 @@ Sample code to add the Solargraph language server to the LSP plugin
 call LspAddServer([#{name: 'solargraph'
                  \   filetype: ['ruby'],
                  \   path: 'solargraph',
+                 \   args: ['stdio']
+                 \ }])
+```
+
+## Typescript Language Server
+**Language**: Typescript/JavaScript
+
+**Home Page**: [https://github.com/typescript-language-server/typescript-language-server](https://github.com/typescript-language-server/typescript-language-server)
+
+Sample code to add the typescript language server to the LSP plugin
+```
+call LspAddServer([#{name: 'tsserver'
+                 \   filetype: ['javascript', 'typescript'],
+                 \   path: '/usr/local/bin/typescript-language-server',
                  \   args: ['stdio']
                  \ }])
 ```
