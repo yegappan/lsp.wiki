@@ -1,6 +1,21 @@
 
 Language Server Specific Configuration
 
+## Bash Language Server
+**Language**: Bash shell scripts
+
+**Home Page**: [https://github.com/bash-lsp/bash-language-server](https://github.com/bash-lsp/bash-language-server)
+
+Sample code to add the bash language server to the LSP plugin
+```
+" Bash
+call LspAddServer([#{name: 'bashls',
+                 \   filetype: 'sh',
+                 \   path: '/usr/local/bin/bash-language-server',
+                 \   args: ['start']
+                 \ }])
+```
+
 ## Clangd
 **Language**: C/C++
 
@@ -10,7 +25,7 @@ Sample code to add the clangd language server to the LSP plugin
 ```
 call LspAddServer([#{name: 'clangd',
                  \   filetype: ['c', 'cpp'],
-                 \   path: '/usr/bin/clangd',
+                 \   path: '/usr/local/bin/clangd',
                  \   args: ['--background-index', '--clang-tidy']
                  \ }])
 ```
@@ -43,8 +58,37 @@ Sample code to add the gopls language server to the LSP plugin
 ```
 call LspAddServer([#{name: 'gopls',
                  \   filetype: 'go',
-                 \   path: '/usr/bin/gopls',
+                 \   path: '/usr/local/bin/gopls',
                  \   args: ['serve']
+                 \ }])
+```
+
+## Eclipse JDT Language Server
+**Language**: Java
+
+**Home Page**: [https://github.com/eclipse/eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls)
+
+Sample code to add the jdtls language server to the LSP plugin
+```
+call LspAddServer([#{name: 'jdtls',
+                 \   filetype: 'java',
+                 \   path: '/usr/local/jdtls/bin/jdtls',
+                 \   args: []
+                 \ }])
+```
+
+## LusLS
+**Language**: Lua
+
+**Home Page**: [https://github.com/LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server)
+
+Sample code to add the luals language server to the LSP plugin
+```
+call LspAddServer([#{name: 'luals',
+                 \   filetype: 'lua',
+                 \   path: '/usr/local/luals/bin/lua-language-server',
+                 \   args: [],
+                 \   debug: v:true
                  \ }])
 ```
 
@@ -58,7 +102,21 @@ Sample code to add the Perl Navigator language server to the LSP plugin
 call LspAddServer([#{name: 'perlnavigator',
                  \   filetype: ['perl'],
                  \   path: '/usr/bin/node',
-                 \   args: ['/home/PerlNavigator/server/out/server.js', '--stdio']
+                 \   args: ['/usr/local/PerlNavigator/server/out/server.js', '--stdio']
+                 \ }])
+```
+
+## PHP Intelephense
+**Language**: PHP
+
+**Home Page**: [https://github.com/bmewburn/vscode-intelephense](https://github.com/bmewburn/vscode-intelephense)
+
+Sample code to add the intelephense language server to the LSP plugin
+```
+call LspAddServer([#{name: 'intelephense',
+                 \   filetype: ['php'],
+                 \   path: '/usr/local/bin/intelephense',
+                 \   args: ['--stdio']
                  \ }])
 ```
 
@@ -85,7 +143,7 @@ Sample code to add the rust-analyzer language server to the LSP plugin
 ```
 call LspAddServer([#{name: 'rustanalyzer',
                  \   filetype: ['rust'],
-                 \   path: '/usr/bin/rust-analyzer-x86_64-unknown-linux-gnu',
+                 \   path: '/usr/local/bin/rust-analyzer-x86_64-unknown-linux-gnu',
                  \   args: [],
                  \   syncInit: v:true
                  \ }])
@@ -100,7 +158,7 @@ Sample code to add the Vimscript language server to the LSP plugin
 ```
 call LspAddServer([#{name: 'vimls',
                  \   filetype: 'vim',
-                 \   path: '/usr/bin/vim-language-server',
+                 \   path: '/usr/local/bin/vim-language-server',
                  \   args: ['--stdio']
                  \ }])
 ```
