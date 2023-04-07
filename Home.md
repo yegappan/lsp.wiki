@@ -30,6 +30,22 @@ call LspAddServer([#{name: 'clangd',
                  \ }])
 ```
 
+## CSS Language Server
+**Language**: CSS
+
+**Home Page**: [https://github.com/vscode-langservers/vscode-css-languageserver-bin](https://github.com/vscode-langservers/vscode-css-languageserver-bin)
+
+Sample code to add the CSS language server to the LSP plugin
+```
+call LspAddServer([#{name: 'cssls',
+                 \   filetype: 'css',
+                 \   path: '/usr/local/node_modules/.bin/css-languageserver',
+                 \   args: ['--stdio'],
+                 \ }])
+```
+
+_Note_: The CSS language server supports code completion only if the _snippetSupport_ option is enabled.
+
 ## Deno
 **Language**: Typescript/Javascript
 
@@ -49,6 +65,20 @@ call LspAddServer([#{name: 'deno',
                  \ }])
 ```
 
+## Eclipse JDT Language Server
+**Language**: Java
+
+**Home Page**: [https://github.com/eclipse/eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls)
+
+Sample code to add the jdtls language server to the LSP plugin
+```
+call LspAddServer([#{name: 'jdtls',
+                 \   filetype: 'java',
+                 \   path: '/usr/local/jdtls/bin/jdtls',
+                 \   args: []
+                 \ }])
+```
+
 ## Gopls
 **Language**: Go
 
@@ -63,19 +93,21 @@ call LspAddServer([#{name: 'gopls',
                  \ }])
 ```
 
-## Eclipse JDT Language Server
-**Language**: Java
+## HTML Language Server
+**Language**: html
 
-**Home Page**: [https://github.com/eclipse/eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls)
+**Home Page**: [https://github.com/vscode-langservers/vscode-html-languageserver-bin](https://github.com/vscode-langservers/vscode-html-languageserver-bin)
 
-Sample code to add the jdtls language server to the LSP plugin
+Sample code to add the HTML language server to the LSP plugin
 ```
-call LspAddServer([#{name: 'jdtls',
-                 \   filetype: 'java',
-                 \   path: '/usr/local/jdtls/bin/jdtls',
-                 \   args: []
+call LspAddServer([#{name: 'htmlls',
+                 \   filetype: 'html',
+                 \   path: '/usr/local/node_modules/.bin/html-languageserver',
+                 \   args: ['--stdio'],
                  \ }])
 ```
+
+_Note_: The HTML language server supports code completion only if the _snippetSupport_ option is enabled.
 
 ## Lua Language Server
 **Language**: Lua
