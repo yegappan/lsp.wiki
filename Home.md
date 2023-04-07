@@ -134,6 +134,20 @@ call LspAddServer([#{name: 'pylsp',
                  \ }])
 ```
 
+## Solargraph
+**Language**: Ruby
+
+**Home Page**: [https://solargraph.org/](https://solargraph.org/)
+
+Sample code to add the Solargraph language server to the LSP plugin
+```
+call LspAddServer([#{name: 'solargraph'
+                 \   filetype: ['ruby'],
+                 \   path: 'solargraph',
+                 \   args: ['stdio']
+                 \ }])
+```
+
 ## Rust-analyzer
 **Language**: Rust
 
