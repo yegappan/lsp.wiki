@@ -79,6 +79,20 @@ call LspAddServer([#{name: 'jdtls',
                  \ }])
 ```
 
+## Fortran Language Server
+**Language**: Fortran
+
+**Home Page**: [https://github.com/hansec/fortran-language-server](https://github.com/hansec/fortran-language-server)
+
+Sample code to add the fortran language server to the LSP plugin
+```
+call LspAddServer([#{name: 'fortls',
+                 \   filetype: 'fortran',
+                 \   path: '/usr/local/bin/fortls',
+                 \   args: ['--use_signature_help', '--hover_signature']
+                 \ }])
+```
+
 ## Gopls
 **Language**: Go
 
