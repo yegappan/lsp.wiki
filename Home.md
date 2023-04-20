@@ -6,7 +6,7 @@ Language Server Specific Configuration
 
 **Home Page**: [https://github.com/bash-lsp/bash-language-server](https://github.com/bash-lsp/bash-language-server)
 
-Sample code to add the bash language server to the LSP plugin
+Sample code to add the bash language server to the LSP plugin:
 ```
 " Bash
 call LspAddServer([#{name: 'bashls',
@@ -21,7 +21,7 @@ call LspAddServer([#{name: 'bashls',
 
 **Home Page**: [https://clangd.llvm.org/](https://clangd.llvm.org/)
 
-Sample code to add the clangd language server to the LSP plugin
+Sample code to add the clangd language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'clangd',
                  \   filetype: ['c', 'cpp'],
@@ -35,7 +35,7 @@ call LspAddServer([#{name: 'clangd',
 
 **Home Page**: [https://github.com/vscode-langservers/vscode-css-languageserver-bin](https://github.com/vscode-langservers/vscode-css-languageserver-bin)
 
-Sample code to add the CSS language server to the LSP plugin
+Sample code to add the CSS language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'cssls',
                  \   filetype: 'css',
@@ -51,7 +51,7 @@ _Note_: The CSS language server supports code completion only if the _snippetSup
 
 **Home Page**: [https://deno.land](https://deno.land)
 
-Sample code to add the deno language server to the LSP plugin
+Sample code to add the deno language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'deno',
                  \   filetype: ['javascript', 'typescript'],
@@ -70,7 +70,7 @@ call LspAddServer([#{name: 'deno',
 
 **Home Page**: [https://github.com/eclipse/eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls)
 
-Sample code to add the jdtls language server to the LSP plugin
+Sample code to add the jdtls language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'jdtls',
                  \   filetype: 'java',
@@ -84,7 +84,7 @@ call LspAddServer([#{name: 'jdtls',
 
 **Home Page**: [https://github.com/hansec/fortran-language-server](https://github.com/hansec/fortran-language-server)
 
-Sample code to add the fortran language server to the LSP plugin
+Sample code to add the fortran language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'fortls',
                  \   filetype: 'fortran',
@@ -98,7 +98,7 @@ call LspAddServer([#{name: 'fortls',
 
 **Home Page**: [https://github.com/golang/tools/tree/master/gopls](https://github.com/golang/tools/tree/master/gopls)
 
-Sample code to add the gopls language server to the LSP plugin
+Sample code to add the gopls language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'gopls',
                  \   filetype: 'go',
@@ -112,7 +112,7 @@ call LspAddServer([#{name: 'gopls',
 
 **Home Page**: [https://github.com/vscode-langservers/vscode-html-languageserver-bin](https://github.com/vscode-langservers/vscode-html-languageserver-bin)
 
-Sample code to add the HTML language server to the LSP plugin
+Sample code to add the HTML language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'htmlls',
                  \   filetype: 'html',
@@ -128,7 +128,7 @@ _Note_: The HTML language server supports code completion only if the _snippetSu
 
 **Home Page**: [https://github.com/LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server)
 
-Sample code to add the luals language server to the LSP plugin
+Sample code to add the luals language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'luals',
                  \   filetype: 'lua',
@@ -143,7 +143,7 @@ call LspAddServer([#{name: 'luals',
 
 **Home Page**: [https://github.com/bscan/PerlNavigator](https://github.com/bscan/PerlNavigator)
 
-Sample code to add the Perl Navigator language server to the LSP plugin
+Sample code to add the Perl Navigator language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'perlnavigator',
                  \   filetype: ['perl'],
@@ -157,7 +157,7 @@ call LspAddServer([#{name: 'perlnavigator',
 
 **Home Page**: [https://github.com/bmewburn/vscode-intelephense](https://github.com/bmewburn/vscode-intelephense)
 
-Sample code to add the intelephense language server to the LSP plugin
+Sample code to add the intelephense language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'intelephense',
                  \   filetype: ['php'],
@@ -171,7 +171,7 @@ call LspAddServer([#{name: 'intelephense',
 
 **Home Page**: [https://github.com/python-lsp/python-lsp-server](https://github.com/python-lsp/python-lsp-server)
 
-Sample code to add the pylsp language server to the LSP plugin
+Sample code to add the pylsp language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'pylsp',
                  \   filetype: 'python',
@@ -180,12 +180,35 @@ call LspAddServer([#{name: 'pylsp',
                  \ }])
 ```
 
+## Pyright
+**Language**: Python
+
+**Home Page**: [https://github.com/microsoft/pyright](https://github.com/microsoft/pyright)
+
+Sample code to add the pyright language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'pyright',
+                 \   filetype: 'python',
+                 \   path: '/usr/local/node_modules/.bin/pyright-langserver',
+                 \   args: ['--stdio'],
+                 \   workspaceConfig: #{
+                 \     python: #{
+                 \       pythonPath: '/usr/bin/python3.10'
+                 \   }}
+                 \ }])
+```
+
+Command to install the pyright language server on Linux:
+```
+   $ npm install -g pyright
+```
+
 ## Rust-analyzer
 **Language**: Rust
 
 **Home Page**: [https://rust-analyzer.github.io/](https://rust-analyzer.github.io/)
 
-Sample code to add the rust-analyzer language server to the LSP plugin
+Sample code to add the rust-analyzer language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'rustanalyzer',
                  \   filetype: ['rust'],
@@ -199,7 +222,7 @@ call LspAddServer([#{name: 'rustanalyzer',
 
 **Home Page**: [https://solargraph.org/](https://solargraph.org/)
 
-Sample code to add the Solargraph language server to the LSP plugin
+Sample code to add the Solargraph language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'solargraph'
                  \   filetype: ['ruby'],
@@ -213,7 +236,7 @@ call LspAddServer([#{name: 'solargraph'
 
 **Home Page**: [https://github.com/typescript-language-server/typescript-language-server](https://github.com/typescript-language-server/typescript-language-server)
 
-Sample code to add the typescript language server to the LSP plugin
+Sample code to add the typescript language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'tsserver'
                  \   filetype: ['javascript', 'typescript'],
@@ -227,7 +250,7 @@ call LspAddServer([#{name: 'tsserver'
 
 **Home Page**: [https://github.com/iamcco/vim-language-server](https://github.com/iamcco/vim-language-server)
 
-Sample code to add the Vimscript language server to the LSP plugin
+Sample code to add the Vimscript language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'vimls',
                  \   filetype: 'vim',
