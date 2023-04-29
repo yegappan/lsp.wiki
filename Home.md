@@ -258,3 +258,22 @@ call LspAddServer([#{name: 'vimls',
                  \   args: ['--stdio']
                  \ }])
 ```
+
+## Volar Server
+**Language**: Vue
+
+**Home Page**: [https://github.com/vuejs/language-tools](https://github.com/vuejs/language-tools)
+
+Sample code to add the Volar language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'volar-server',
+                 \   filetype: ['vue', 'typescript'],
+                 \   path: '/usr/local/node_modules/.bin/volar-server',
+                 \   args: ['--stdio'],
+                 \   initializationOptions: #{
+                 \       typescript: #{
+                 \           tsdk: ''
+                 \       }
+                 \   }
+                 \ }])
+```
