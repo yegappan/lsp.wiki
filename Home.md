@@ -272,7 +272,7 @@ call LspAddServer([#{name: 'volar-server',
                  \   args: ['--stdio'],
                  \   initializationOptions: #{
                  \       typescript: #{
-                 \           tsdk: ''
+                 \           tsdk: '/usr/local/node_modules/typescript/lib'
                  \       }
                  \   }
                  \ }])
