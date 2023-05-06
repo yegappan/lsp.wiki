@@ -1,6 +1,25 @@
 
 Language Server Specific Configuration
 
+## Angular Language Server
+**Language**: HTML
+
+**Home Page**: [https://github.com/angular/vscode-ng-language-service](https://github.com/angular/vscode-ng-language-service)
+
+Sample code to add the bash language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'angular',
+                 \   filetype: 'html',
+                 \   path: '/usr/local/bin/ngserver.cmd',
+                 \   args: ['--stdio', '--ngProbeLocations', '/usr/local/bin/@angular/language-service', '--tsProbeLocations', '/usr/local/bin/typescript']
+                 \ }])
+```
+
+Command to install the angular language server on Linux:
+```
+npm install -g @angular/language-server @angular/language-service typescript
+```
+
 ## Bash Language Server
 **Language**: Bash shell scripts
 
