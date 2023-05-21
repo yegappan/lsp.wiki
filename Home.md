@@ -71,7 +71,7 @@ _Note_: The CSS language server supports code completion only if the _snippetSup
 
 **Language**: Dart
 
-**Home Page**: [https://github.com/dart-lang/sdk/blob/main/pkg/analysis_server/tool/lsp_spec/README.md]
+**Home Page**: [https://github.com/dart-lang/sdk/blob/main/pkg/analysis_server/tool/lsp_spec/README.md](https://github.com/dart-lang/sdk/blob/main/pkg/analysis_server/tool/lsp_spec/README.md)
 
 Sample code to add the dart language server to the LSP plugin:
 
