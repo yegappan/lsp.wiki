@@ -1,6 +1,8 @@
 
 Language Server Specific Configuration
 
+Information about using various language servers with the LSP plugin is below.  A sample VimScript code snippet is given for each language server to register the server with the LSP plugin.  A sample absolute path to the language server executable is used in these examples.  You may need to modify the path to match where the language server is installed in your system.  In some cases, it may be simpler to add the language server path to the PATH environment variable.
+
 ## Angular Language Server
 **Language**: HTML
 
@@ -64,6 +66,22 @@ call LspAddServer([#{name: 'cssls',
 ```
 
 _Note_: The CSS language server supports code completion only if the _snippetSupport_ option is enabled.
+
+## Dart
+
+**Language**: Dart
+
+**Home Page**: [https://github.com/dart-lang/sdk/blob/main/pkg/analysis_server/tool/lsp_spec/README.md]
+
+Sample code to add the dart language server to the LSP plugin:
+
+```
+call LspAddServer([#{name: 'dart',
+                 \   filetype: ['dart'],
+                 \   path: '/usr/lib/dart/bin/dart',
+                 \   args: ['language-server', '--client-id', 'vim']
+                 \ }])
+```
 
 ## Deno
 **Language**: Typescript/Javascript
