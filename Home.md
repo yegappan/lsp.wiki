@@ -171,7 +171,20 @@ call LspAddServer([#{name: 'luals',
                  \   filetype: 'lua',
                  \   path: '/usr/local/luals/bin/lua-language-server',
                  \   args: [],
-                 \   debug: v:true
+                 \ }])
+```
+
+## Omnisharp Language Server
+**Language**: C#
+
+**Home Page**: [https://github.com/OmniSharp/omnisharp-roslyn](https://github.com/OmniSharp/omnisharp-roslyn)
+
+Sample code to add the omnisharp language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'omnisharp',
+                 \   filetype: 'cs',
+                 \   path: expand('$HOME/omnisharp/omnisharp.exe'),
+                 \   args: ['--z', '--languageserver', '--encoding', 'utf-8'],
                  \ }])
 ```
 
