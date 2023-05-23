@@ -113,8 +113,19 @@ call LspAddServer([#{name: 'jdtls',
                  \   filetype: 'java',
                  \   path: '/usr/local/jdtls/bin/jdtls',
                  \   args: []
+                 \   initializationOptions: {
+                 \       settings: {
+                 \           java: {
+                 \               completion: {
+                 \                   filteredTypes: ["com.sun.*", "java.awt.*", "jdk.*", "org.graalvm.*", "sun.*", "javax.awt.*", "javax.swing.*"],
+                 \               },
+                 \           },
+                 \       },
+                 \   },
                  \ }])
 ```
+
+The [Eclipse Java language server wiki page](https://github.com/eclipse/eclipse.jdt.ls/wiki/Running-the-JAVA-LS-server-from-the-command-line#initialize-request) has more information about the jdtls language server initialization options.
 
 ## Fortran Language Server
 **Language**: Fortran
