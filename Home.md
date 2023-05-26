@@ -128,7 +128,7 @@ call LspAddServer([#{name: 'jdtls',
 The [Eclipse Java language server wiki page](https://github.com/eclipse/eclipse.jdt.ls/wiki/Running-the-JAVA-LS-server-from-the-command-line#initialize-request) has more information about the jdtls language server initialization options.
 
 ## EFM Language Server
-**Language**: Static Analyzer
+**Language**: General Purpose Language Server
 
 **Home Page**: [https://github.com/mattn/efm-langserver](https://github.com/mattn/efm-langserver)
 
