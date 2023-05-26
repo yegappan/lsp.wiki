@@ -127,6 +127,45 @@ call LspAddServer([#{name: 'jdtls',
 
 The [Eclipse Java language server wiki page](https://github.com/eclipse/eclipse.jdt.ls/wiki/Running-the-JAVA-LS-server-from-the-command-line#initialize-request) has more information about the jdtls language server initialization options.
 
+## EFM Language Server
+**Language**: Static Analyzer
+
+**Home Page**: [https://github.com/mattn/efm-langserver](https://github.com/mattn/efm-langserver)
+
+Sample code to add the efm language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'efm-langserver',
+		 \   filetype: ['javascript', 'typescript'],
+                 \   path: '/usr/local/bin/efm-langserver',
+                 \   args: []
+		 \   initializationOptions: #{
+		 \       documentFormatting: v:true
+		 \   },
+		 \   workspaceConfig: #{
+		 \     languages: #{
+		 \       javascript: [
+		 \         #{
+		 \            lintCommand: "eslint -f unix --stdin --stdin-filename ${INPUT}",
+		 \            lintStdin: true,
+		 \            lintFormats: ["%f:%l:%c: %m"],
+		 \            formatCommand: "eslint --fix-to-stdout --stdin --stdin-filename=${INPUT}",
+		 \            formatStdin: v:true
+		 \         }
+		 \       ],
+		 \       typescript: [
+		 \         #{
+		 \            lintCommand: "eslint -f unix --stdin --stdin-filename ${INPUT}",
+		 \            lintStdin: v:true,
+		 \            lintFormats: ["%f:%l:%c: %m"],
+		 \            formatCommand: "eslint --fix-to-stdout --stdin --stdin-filename=${INPUT}",
+		 \            formatStdin: v:true
+		 \          }
+		 \       ]
+		 \     }
+		 \   }
+                 \ }])
+```
+
 ## Fortran Language Server
 **Language**: Fortran
 
