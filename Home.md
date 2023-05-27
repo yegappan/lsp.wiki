@@ -137,7 +137,7 @@ Sample code to add the efm language server to the LSP plugin:
 call LspAddServer([#{name: 'efm-langserver',
 		 \   filetype: ['javascript', 'typescript'],
                  \   path: '/usr/local/bin/efm-langserver',
-                 \   args: []
+                 \   args: [],
 		 \   initializationOptions: #{
 		 \       documentFormatting: v:true
 		 \   },
