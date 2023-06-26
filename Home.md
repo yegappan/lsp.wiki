@@ -4,11 +4,11 @@ Language Server Specific Configuration
 Information about using various language servers with the LSP plugin is below.  A sample VimScript code snippet is given for each language server to register the server with the LSP plugin.  A sample absolute path to the language server executable is used in these examples.  You may need to modify the path to match where the language server is installed in your system.  In some cases, it may be simpler to add the language server path to the PATH environment variable.
 
 ## Angular Language Server
-**Language**: HTML
+**Language**: [Angular Templates](https://en.wikipedia.org/wiki/Angular_(web_framework))
 
 **Home Page**: [https://github.com/angular/vscode-ng-language-service](https://github.com/angular/vscode-ng-language-service)
 
-Sample code to add the bash language server to the LSP plugin:
+Sample code to add the angular language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'angular',
                  \   filetype: 'html',
@@ -22,8 +22,28 @@ Command to install the angular language server on Linux:
 npm install -g @angular/language-server @angular/language-service typescript
 ```
 
+## AWK Language Server
+**Language**: [AWK scripts](https://en.wikipedia.org/wiki/AWK)
+
+**Home Page**: [https://github.com/Beaglefoot/awk-language-server](https://github.com/Beaglefoot/awk-language-server)
+
+Sample code to add the awk language server to the LSP plugin:
+```
+" Awk
+call LspAddServer([#{name: 'awkls',
+                 \   filetype: 'awk',
+                 \   path: '/usr/local/bin/awk-language-server',
+                 \   args: []
+                 \ }])
+```
+
+Command to install the awk language server on Linux:
+```
+npm install -g awk-language-server
+```
+
 ## Bash Language Server
-**Language**: Bash shell scripts
+**Language**: [Bash shell scripts](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
 
 **Home Page**: [https://github.com/bash-lsp/bash-language-server](https://github.com/bash-lsp/bash-language-server)
 
