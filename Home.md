@@ -122,12 +122,12 @@ call LspAddServer([#{name: 'deno',
                  \ }])
 ```
 
-## Eclipse JDT Language Server
+## Eclipse Java Language Server
 **Language**: Java
 
 **Home Page**: [https://github.com/eclipse/eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls)
 
-Sample code to add the jdtls language server to the LSP plugin:
+Sample code to add the Eclipse Java Development Tools (JDT) language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'jdtls',
                  \   filetype: 'java',
@@ -351,12 +351,12 @@ call LspAddServer([#{name: 'solargraph'
                  \ }])
 ```
 
-## Typescript Language Server
+## Typescript/Javascript Language Server
 **Language**: Typescript/JavaScript
 
 **Home Page**: [https://github.com/typescript-language-server/typescript-language-server](https://github.com/typescript-language-server/typescript-language-server)
 
-Sample code to add the typescript language server to the LSP plugin:
+Sample code to add the typescript/javascript language server to the LSP plugin:
 ```
 call LspAddServer([#{name: 'tsserver'
                  \   filetype: ['javascript', 'typescript'],
