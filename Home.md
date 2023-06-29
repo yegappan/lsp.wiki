@@ -351,6 +351,20 @@ call LspAddServer([#{name: 'solargraph'
                  \ }])
 ```
 
+## Swift Language Server
+**Language**: [Swift](https://www.swift.org/)
+
+**Home Page**: [https://github.com/apple/sourcekit-lsp](https://github.com/apple/sourcekit-lsp)
+
+Sample code to add the swift language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'swiftls'
+                 \   filetype: ['swift'],
+                 \   path: '/usr/bin/xcrun',
+                 \   args: ['sourcekit-lsp']
+                 \ }])
+```
+
 ## Typescript/Javascript Language Server
 **Language**: Typescript/JavaScript
 
