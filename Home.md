@@ -244,6 +244,17 @@ call LspAddServer([#{name: 'luals',
                  \ }])
 ```
 
+To enable the inlay hint support, include the following in the above code to add the Lua language server:
+```
+    \   workspaceConfig: #{
+    \     Lua: #{
+    \       hint: #{
+    \         enable: v:true,
+    \       }
+    \     }
+    \   }
+```
+
 ## Omnisharp Language Server
 **Language**: C#
 
