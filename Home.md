@@ -354,6 +354,8 @@ Command to install the pyright language server on Linux:
    $ npm install -g pyright
 ```
 
+**Server Configuration**: [https://microsoft.github.io/pyright/#/configuration](https://microsoft.github.io/pyright/#/configuration)
+
 ## Rust-analyzer
 **Language**: Rust
 
