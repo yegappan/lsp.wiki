@@ -214,6 +214,23 @@ call LspAddServer([#{name: 'gopls',
                  \ }])
 ```
 
+To enable the inlay hint support, include the following in the above code to add the gopls language server:
+```
+    \   workspaceConfig: #{
+    \     gopls: #{
+    \       hints: #{
+    \         assignVariableTypes: v:true,
+    \         compositeLiteralFields: v:true,
+    \         compositeLiteralTypes: v:true,
+    \         constantValues: v:true,
+    \         functionTypeParameters: v:true,
+    \         parameterNames: v:true,
+    \         rangeVariableTypes: v:true
+    \       }
+    \     }
+    \   }
+```
+
 ## HTML Language Server
 **Language**: html
 
