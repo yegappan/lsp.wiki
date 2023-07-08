@@ -214,6 +214,8 @@ call LspAddServer([#{name: 'gopls',
                  \ }])
 ```
 
+**Server Configuration**: [https://github.com/golang/tools/blob/master/gopls/doc/settings.md](https://github.com/golang/tools/blob/master/gopls/doc/settings.md)
+
 To enable the inlay hint support, include the following in the above code to add the gopls language server:
 ```
     \   workspaceConfig: #{
@@ -260,6 +262,7 @@ call LspAddServer([#{name: 'luals',
                  \   args: [],
                  \ }])
 ```
+**Server Configuration**: [https://github.com/LuaLS/lua-language-server/wiki/Settings](https://github.com/LuaLS/lua-language-server/wiki/Settings)
 
 To enable the inlay hint support, include the following in the above code to add the Lua language server:
 ```
@@ -365,6 +368,23 @@ call LspAddServer([#{name: 'rustanalyzer',
                  \   syncInit: v:true
                  \ }])
 ```
+
+**Server Configuration**: [https://rust-analyzer.github.io/manual.html#configuration](https://rust-analyzer.github.io/manual.html#configuration)
+
+To enable the inlay hint support, include the following in the above code to add the rust-analyzer language server:
+```
+    \  initializationOptions: #{
+    \    inlayHints: #{
+    \      typeHints: #{
+    \        enable: v:true
+    \      },
+    \      parameterHints: #{
+    \        enable: v:true
+    \      }
+    \    },
+    \  }
+```
+
 ## Solargraph
 **Language**: Ruby
 
