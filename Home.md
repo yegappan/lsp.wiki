@@ -186,6 +186,25 @@ call LspAddServer([#{name: 'efm-langserver',
                  \ }])
 ```
 
+## Emmet Language Server
+**Language**: HTML
+
+**Home Page**: [https://github.com/olrtg/emmet-language-server](https://github.com/olrtg/emmet-language-server)
+
+Sample code to add the emmet language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'emmet',
+                 \   filetype: 'html',
+                 \   path: '/usr/local/node_modules/.bin/emmet-language-server',
+                 \   args: ['--stdio'],
+                 \ }])
+```
+
+Command to install the emmet language server on Linux:
+```
+npm install -g @olrtg/emmet-language-server
+```
+
 ## Fortran Language Server
 **Language**: Fortran
 
