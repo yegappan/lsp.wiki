@@ -480,3 +480,59 @@ call LspAddServer([#{name: 'volar-server',
                  \   }
                  \ }])
 ```
+
+## VS Code CSS Language Server
+**Language**: CSS
+
+**Home Page**: [https://github.com/hrsh7th/vscode-langservers-extracted](https://github.com/hrsh7th/vscode-langservers-extracted)
+
+Sample code to add the VS Code CSS language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'vscode-css-server',
+                 \   filetype: ['css'],
+                 \   path: '/usr/local/node_modules/.bin/vscode-css-language-server',
+                 \   args: ['--stdio'],
+                 \ }])
+```
+
+## VS Code ESLint Language Server
+**Language**: Javascript
+
+**Home Page**: [https://github.com/hrsh7th/vscode-langservers-extracted](https://github.com/hrsh7th/vscode-langservers-extracted)
+
+Sample code to add the VS Code ESLint language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'vscode-eslint-server',
+                 \   filetype: ['javascript'],
+                 \   path: '/usr/local/node_modules/.bin/vscode-eslint-language-server',
+                 \   args: ['--stdio'],
+                 \ }])
+```
+
+## VS Code HTML Language Server
+**Language**: HTML
+
+**Home Page**: [https://github.com/hrsh7th/vscode-langservers-extracted](https://github.com/hrsh7th/vscode-langservers-extracted)
+
+Sample code to add the VS Code HTML language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'vscode-html-server',
+                 \   filetype: ['html'],
+                 \   path: '/usr/local/node_modules/.bin/vscode-html-language-server',
+                 \   args: ['--stdio'],
+                 \ }])
+```
+
+## VS Code JSON Language Server
+**Language**: JSON
+
+**Home Page**: [https://github.com/hrsh7th/vscode-langservers-extracted](https://github.com/hrsh7th/vscode-langservers-extracted)
+
+Sample code to add the VS Code JSON language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'vscode-json-server',
+                 \   filetype: ['json'],
+                 \   path: '/usr/local/node_modules/.bin/vscode-json-language-server',
+                 \   args: ['--stdio'],
+                 \ }])
+```
