@@ -536,3 +536,18 @@ call LspAddServer([#{name: 'vscode-json-server',
                  \   args: ['--stdio'],
                  \ }])
 ```
+
+## VS Code Markdown Language Server
+**Language**: markdown
+
+**Home Page**: [https://github.com/hrsh7th/vscode-langservers-extracted](https://github.com/hrsh7th/vscode-langservers-extracted)
+
+Sample code to add the VS Code Markdown language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'vscode-markdown-server',
+                 \   filetype: ['md'],
+                 \   path: '/usr/local/node_modules/.bin/vscode-markdown-language-server',
+                 \   args: ['--stdio'],
+                 \ }])
+```
+
