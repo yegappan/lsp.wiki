@@ -481,6 +481,23 @@ call LspAddServer([#{name: 'volar-server',
                  \ }])
 ```
 
+Another example using the [vue-ls](https://www.npmjs.com/package/vue-ls) language server:
+```
+call LspAddServer([#{name: 'vue-ls',
+                 \   filetype: ['vue'],
+                 \   path: 'vue-language-server',
+                 \   args: ['--stdio'],
+                 \   initializationOptions: #{
+                 \       typescript: #{
+                 \           tsdk: '/usr/local/node_modules/typescript/lib'
+                 \       }
+                 \       vue: #{
+                 \           hybridMode: false
+                 \       }
+                 \   }
+                 \ }])
+```
+
 ## VS Code CSS Language Server
 **Language**: CSS
 
