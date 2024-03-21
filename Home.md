@@ -481,7 +481,7 @@ call LspAddServer([#{name: 'volar-server',
                  \ }])
 ```
 
-Another example using the [vue-ls](https://www.npmjs.com/package/vue-ls) language server:
+For Volar 2:
 ```
 call LspAddServer([#{name: 'vue-ls',
                  \   filetype: ['vue'],
@@ -497,6 +497,7 @@ call LspAddServer([#{name: 'vue-ls',
                  \   }
                  \ }])
 ```
+_Note_: The `hybridMode` item in `initializationOptions` is needed if you are using version >= 2.0.7.
 
 ## VS Code CSS Language Server
 **Language**: CSS
