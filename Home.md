@@ -166,7 +166,7 @@ call LspAddServer([#{name: 'efm-langserver',
 		 \       javascript: [
 		 \         #{
 		 \            lintCommand: "eslint -f unix --stdin --stdin-filename ${INPUT}",
-		 \            lintStdin: true,
+		 \            lintStdin: v:true,
 		 \            lintFormats: ["%f:%l:%c: %m"],
 		 \            formatCommand: "eslint --fix-to-stdout --stdin --stdin-filename=${INPUT}",
 		 \            formatStdin: v:true
