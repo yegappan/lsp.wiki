@@ -304,7 +304,7 @@ Sample code to add the omnisharp language server to the LSP plugin:
 call LspAddServer([#{name: 'omnisharp',
                  \   filetype: 'cs',
                  \   path: expand('$HOME/omnisharp/omnisharp.exe'),
-                 \   args: ['--z', '--languageserver', '--encoding', 'utf-8'],
+                 \   args: ['-z', '--languageserver', '--encoding', 'utf-8'],
                  \ }])
 ```
 
