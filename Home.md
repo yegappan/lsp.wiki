@@ -492,7 +492,7 @@ call LspAddServer([#{name: 'vue-ls',
                  \           tsdk: '/usr/local/node_modules/typescript/lib'
                  \       }
                  \       vue: #{
-                 \           hybridMode: false
+                 \           hybridMode: v:false
                  \       }
                  \   }
                  \ }])
