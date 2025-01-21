@@ -444,7 +444,7 @@ Sample code to add the typescript/javascript language server to the LSP plugin:
 call LspAddServer([#{name: 'tsserver'
                  \   filetype: ['javascript', 'typescript'],
                  \   path: '/usr/local/bin/typescript-language-server',
-                 \   args: ['stdio']
+                 \   args: ['--stdio']
                  \ }])
 ```
 
