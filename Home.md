@@ -420,6 +420,20 @@ call LspAddServer([#{name: 'solargraph'
                  \ }])
 ```
 
+## Svelte Language Server
+**Language**: [Svelte](https://svelte.dev)
+
+**Home Page**: [https://github.com/sveltejs/language-tools](https://github.com/sveltejs/language-tools)
+
+Sample code to add the svelte language server to the LSP plugin:
+```
+call LspAddServer([#{name: 'svelte'
+                 \   filetype: ['svelte'],
+                 \   path: '/usr/local/node_modules/.bin/svelteserver',
+                 \   args: ['--stdio']
+                 \ }])
+```
+
 ## Swift Language Server
 **Language**: [Swift](https://www.swift.org/)
 
