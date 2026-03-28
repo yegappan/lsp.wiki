@@ -74,7 +74,7 @@ call LspAddServer([#{name: 'clangd',
 ## CSS Language Server
 **Language**: CSS
 
-**Home Page**: [https://github.com/vscode-langservers/vscode-css-languageserver-bin](https://github.com/vscode-langservers/vscode-css-languageserver-bin)
+**Home Page**: [https://github.com/Microsoft/vscode-css-languageservice](https://github.com/Microsoft/vscode-css-languageservice)
 
 Sample code to add the CSS language server to the LSP plugin:
 ```
