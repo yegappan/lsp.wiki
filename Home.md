@@ -57,6 +57,21 @@ call LspAddServer([#{name: 'bashls',
                  \ }])
 ```
 
+## Biome Language Server
+**Language**: Javascript, Typescript, JSON, HTML, CSS, GraphQL
+
+**Home Page**: [https://github.com/biomejs/biome](https://github.com/biomejs/biome)
+
+Sample code to add the biome language server to the LSP plugin:
+```
+" Biome
+call LspAddServer([#{name: 'biome',
+                 \   filetype: ['javascript', 'javascriptreact', 'typescript', 'typescriptreact'],
+                 \   path: '/usr/local/bin/biome',
+                 \   args: ['lsp-proxy']
+                 \ }])
+```
+
 ## Clangd
 **Language**: C/C++
 
