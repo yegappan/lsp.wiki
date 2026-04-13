@@ -58,7 +58,7 @@ call LspAddServer([#{name: 'bashls',
 ```
 
 ## Biome Language Server
-**Languages**: Javascript, Typescript, JSON, HTML, CSS, GraphQL
+**Languages**: [Javascript, Typescript, JSON, HTML, CSS, GraphQL](https://biomejs.dev/internals/language-support/)
 
 **Home Page**: [https://github.com/biomejs/biome](https://github.com/biomejs/biome)
 
