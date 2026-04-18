@@ -309,6 +309,23 @@ To enable the inlay hint support, include the following in the above code to add
     \   }
 ```
 
+# Marksman Language Server
+**Language**: markdown
+**Home Page**: [https://github.com/artempyanykh/marksman/tree/main](https://github.com/OmniSharp/omnisharp-roslyn)
+
+#### Installation
+Install the marksman language server using these [instructions](https://github.com/artempyanykh/marksman/blob/main/docs/install.md).
+
+#### Registration
+Sample code to add the marksman language server to the LSP plugin:
+```vim
+call LspAddServer([#{name: 'marksman',
+                 \   filetype: 'md',
+                 \   path: 'marksman-linux-x64',
+                 \   args: ['server'],
+                 \ }])
+```
+
 ## Omnisharp Language Server
 **Language**: C#
 
