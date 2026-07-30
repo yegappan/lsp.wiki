@@ -480,6 +480,21 @@ call LspAddServer([#{name: 'swiftls'
                  \ }])
 ```
 
+<a name="tailwindcss-language-server"/></a>
+## Tailwind CSS Language Server
+**Language**: CSS
+
+**Home Page**: [https://github.com/tailwindlabs/tailwindcss-intellisense](https://github.com/tailwindlabs/tailwindcss-intellisense)
+
+Sample code to add the tailwindcss language server to the LSP plugin:
+```vim
+call LspAddServer([#{name: 'tailwindcss',
+                \    path: '/usr/local/bin/tailwindcss-language-server',
+                \    args: ['stdio'],
+                \    syncInit: v:true
+                \  }])
+```
+
 ## Typescript/Javascript Language Server
 **Language**: Typescript/JavaScript
 
